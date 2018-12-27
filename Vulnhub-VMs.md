@@ -3,7 +3,7 @@
 * (#3) Stapler: 1 https://www.vulnhub.com/entry/stapler-1,150/
 * (#4) VulnOS: 2 https://www.vulnhub.com/entry/vulnos-2,147/
 * (#5) SickOs: 1.2 https://www.vulnhub.com/entry/sickos-12,144/
-* (#6) Brainpan: 1 ttps://www.vulnhub.com/entry/brainpan-1,51/
+* (#6) Brainpan: 1 https://www.vulnhub.com/entry/brainpan-1,51/
 * (#7) HackLAB: Vulnix https://www.vulnhub.com/entry/hacklab-vulnix,48/
 * (#8) /dev/random: scream https://www.vulnhub.com/entry/devrandom-scream,47/ 
 * (#9) pWnOS: 2.0 https://www.vulnhub.com/entry/pwnos-20-pre-release,34/
